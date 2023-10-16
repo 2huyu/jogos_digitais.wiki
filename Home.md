@@ -94,7 +94,7 @@ Personagem 2: Emma
 
 ### Cronograma
 
-    Estágios de desenvolvimento com datas-alvo, como design, programação, arte e testes.
+    Marcaremos Estágios de desenvolvimento com datas-alvo, como design, programação, arte e testes.
 
 ### Considerações Finais
 
