@@ -2,15 +2,15 @@
 
 # Game Design Document (GDD)
 
-## Equipe de Desenvolvimento
+### Equipe de Desenvolvimento
 
 Zhuyu Chen Su
 Marcos Assis
 Gustavo Carvalho
 
-## Resumo do Jogo
+### Resumo do Jogo
 
-Survival Earth é um jogo educativo que ensina os jogadores a lidar com desastres naturais, como terremotos, enchentes e incêndios florestais. Os jogadores assumem o papel de um sobrevivente em cenários realistas e devem aprender a tomar decisões rápidas para garantir sua própria segurança e a de outras pessoas.
+Survival Nature é um jogo educativo que ensina os jogadores a lidar com desastres naturais, como terremotos, enchentes e incêndios florestais. Os jogadores assumem o papel de um sobrevivente em cenários realistas e devem aprender a tomar decisões rápidas para garantir sua própria segurança e a de outras pessoas.
 Mecânicas do Jogo
 
 Os jogadores enfrentarão vários desastres naturais em ambientes 2D realistas. Eles devem coletar recursos, interagir com outros personagens e tomar decisões estratégicas para sobreviver.
@@ -36,7 +36,7 @@ Nível 3: Incêndio Florestal
     Desafios: Incêndio em expansão, animais em perigo.
     Recompensas: Itens de resgate de animais.
 
-Desenho dos Personagens
+### Desenho dos Personagens
 Personagem 1: Alex
 
     Nome do personagem: Alex
@@ -51,51 +51,51 @@ Personagem 2: Emma
     Funções no jogo: Construir abrigos e jangadas.
     Aparência: Equipamento de construção.
 
-Sistema de Pontuação
+### Sistema de Pontuação
 
     Pontuação baseada na sobrevivência de personagens e no resgate de outros sobreviventes.
 
-Definição da IA do Jogo
+### Definição da IA do Jogo
 
     IA dos desastres naturais e animais selvagens que respondem às ações dos jogadores.
 
-Elementos do Jogo
+### Elementos do Jogo
 
     Personagens, itens de sobrevivência, animais em perigo, recursos naturais.
 
-Áudio
+### Áudio
 
     Música de Fundo: Música tranquila, com aumento de tensão durante desastres.
     Efeitos Sonoros Especiais: Sons realistas de desastres naturais, animais, interações de personagens.
 
-Níveis do Jogo
+### Níveis do Jogo
 
     Descrição detalhada dos três níveis, incluindo layout, desafios e recursos interativos.
 
-Interface do Usuário
+### Interface do Usuário
 
     Tela de Apresentação: Cena de introdução com informações sobre o jogo.
     Menu com opções: Jogar, Instruções, Ligação/Desligamento de Som.
     Tela de ranking de jogadores e pontuação máxima.
     Tela de Game Over: Mensagens personalizadas de acordo com o resultado do jogador.
 
-Arte
+### Arte
 
     Gráficos 2D realistas para personagens, desastres naturais e cenários.
 
-Fluxo do Jogo
+### Fluxo do Jogo
 
     Início do jogo -> Seleção do nível -> Progresso através do nível -> Tela de ranking e pontuação máxima -> Fim do jogo.
 
-Documentação Técnica
+### Documentação Técnica
 
     Ferramentas: Pygame, software de design gráfico, software de áudio.
     Estrutura do código e organização do projeto.
 
-Cronograma
+### Cronograma
 
     Estágios de desenvolvimento com datas-alvo, como design, programação, arte e testes.
 
-Considerações Finais
+### Considerações Finais
 
     Destacar a importância da conscientização ambiental e da preparação para desastres naturais.
